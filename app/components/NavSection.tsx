@@ -46,6 +46,7 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
     const isAboutActive = pathname === "/why-us" || pathname.startsWith("/why-us/") || pathname === "/testimonials";
     const isServicesActive = pathname === "/services" || pathname.startsWith("/services/");
     const isResourcesActive = pathname === "/resources" || pathname.startsWith("/resources/");
+    const isAreasActive = pathname === "/areas-we-serve" || pathname.startsWith("/areas-we-serve/");
 
     return (
         <>
@@ -77,9 +78,13 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                     isHome ? "" : clsx("dark:text-white", variation && inViewContainer && "text-white")
                 )}>
                     <Link className={clsx(
-                        "px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
+                        "px-3 xl:px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
                         isActive("/") ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/30"
                     )} href={"/"}>Home</Link>
+                    <Link className={clsx(
+                        "px-3 xl:px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
+                        isAreasActive ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/30"
+                    )} href={"/areas-we-serve"}>Areas We Serve</Link>
                     {/* Services dropdown */}
                     <div
                         className="relative"
@@ -90,7 +95,7 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                     >
                         <Link
                             className={clsx(
-                                "px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth flex items-center gap-1",
+                                "px-3 xl:px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth flex items-center gap-1",
                                 isServicesActive ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/30"
                             )} href={"/services"}
                         >
@@ -124,7 +129,7 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                         onMouseLeave={() => setAboutOpen(false)}
                     >
                         <button className={clsx(
-                            "px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth flex items-center gap-1 cursor-pointer",
+                            "px-3 xl:px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth flex items-center gap-1 cursor-pointer",
                             isAboutActive ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/30"
                         )}>
                             About <FaChevronDown className={clsx("text-xs transition-transform", aboutOpen && "rotate-180")} />
@@ -151,7 +156,7 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                     </div>
 
                     <Link className={clsx(
-                        "px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
+                        "px-3 xl:px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
                         isActive("/careers") ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/30"
                     )} href={"/careers"}>Careers</Link>
                     {/* Resources dropdown */}
@@ -162,7 +167,7 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                     >
                         <Link
                             className={clsx(
-                                "px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth flex items-center gap-1",
+                                "px-3 xl:px-3.5 py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth flex items-center gap-1",
                                 isResourcesActive ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/30"
                             )} href={"/resources"}
                         >
@@ -198,7 +203,7 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                             </Link>
                             <Link
                                 href="/speak-with-coordinator"
-                                className="hidden sm:inline-flex items-center gap-2 rounded-full bg-white text-forest border border-[#b9d4c0] font-bold px-6 py-2.5 text-sm hover:bg-mint smooth"
+                                className="hidden xl:inline-flex items-center gap-2 rounded-full bg-white text-forest border border-[#b9d4c0] font-bold px-6 py-2.5 text-sm hover:bg-mint smooth"
                             >
                                 Speak With a Coordinator
                             </Link>
@@ -219,7 +224,7 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                             <Link
                                 href="/speak-with-coordinator"
                                 className={clsx(
-                                    "hidden sm:inline-flex items-center gap-2 rounded-full font-bold px-6 py-2.5 text-sm smooth",
+                                    "hidden xl:inline-flex items-center gap-2 rounded-full font-bold px-6 py-2.5 text-sm smooth",
                                     inViewContainer
                                         ? "bg-white/10 text-white border border-white/40 hover:bg-white/20"
                                         : "bg-white text-forest border border-[#b9d4c0] hover:bg-mint"
@@ -262,6 +267,10 @@ export default function NavigationComponent({ variation, inViewContainer }: { va
                         "px-5 origin-right py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
                         isActive("/") ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/25"
                     )} href={"/"}>Home</Link>
+                    <Link onClick={handleClick} className={clsx(
+                        "px-5 origin-right py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
+                        isAreasActive ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/25"
+                    )} href={"/areas-we-serve"}>Areas We Serve</Link>
                     <Link onClick={handleClick} className={clsx(
                         "px-5 origin-right py-2 border-b-2 whitespace-nowrap hover:text-leaf smooth",
                         isServicesActive ? "font-bold border-b-leaf text-leaf" : "border-b-transparent hover:border-b-leaf/25"

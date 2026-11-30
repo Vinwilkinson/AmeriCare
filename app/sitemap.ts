@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { areasWeServe } from "@/app/(pages)/areas-we-serve/cities";
 
 const BASE = "https://americareinhome.com";
 
@@ -89,6 +90,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: "monthly",
             priority: 0.7,
         },
+        // ── Areas we serve (local SEO) ───────────────────────────────────────
+        {
+            url: `${BASE}/areas-we-serve`,
+            lastModified: "2026-11-30",
+            changeFrequency: "monthly",
+            priority: 0.8,
+        },
+        ...areasWeServe.map((area) => ({
+            url: `${BASE}/areas-we-serve/${area.slug}`,
+            lastModified: "2026-11-30",
+            changeFrequency: "monthly" as const,
+            priority: 0.7,
+        })),
         // ── Legal ────────────────────────────────────────────────────────────
         {
             url: `${BASE}/policy`,

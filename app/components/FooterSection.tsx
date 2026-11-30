@@ -23,6 +23,7 @@ const aboutLinks: FooterLink[] = [
 ];
 
 const resourceLinks: FooterLink[] = [
+    { text: "Areas We Serve", href: "/areas-we-serve" },
     { text: "Care Resources", href: "/resources" },
     { text: "Community Resources", href: "/resources/community" },
     { text: "Careers", href: "/careers" },
