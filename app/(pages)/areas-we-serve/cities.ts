@@ -113,6 +113,50 @@ export const areasWeServe: AreaCity[] = [
             ]
     },
     {
+            "slug": "albany-ga",
+            "city": "Albany",
+            "state": "GA",
+            "title": "Home Health Care in Albany, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Albany, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Albany, GA",
+            "heroLead": "Albany is a southwest Georgia center along the Flint River. Its cultural attractions, civic institutions and regional healthcare presence make it an important community for families across the surrounding area.",
+            "communityLead": "Albany is a southwest Georgia center along the Flint River. Its cultural attractions, civic institutions and regional healthcare presence make it an important community for families across the surrounding area.",
+            "communityBody": "Albany is part of Southwest Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Albany",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Flint RiverQuarium",
+                    "Thronateeska Heritage Center",
+                    "Ray Charles Plaza"
+            ],
+            "resourceUrl": "https://www.albanyga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Albany, GA?",
+                            "a": "AmeriCare lists Albany among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Albany",
+            "calloutP": "If you're exploring home healthcare in Albany, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "tifton-ga",
+                    "columbus-ga",
+                    "thomasville-ga"
+            ]
+    },
+    {
             "slug": "alpharetta-ga",
             "city": "Alpharetta",
             "state": "GA",
@@ -200,6 +244,182 @@ export const areasWeServe: AreaCity[] = [
             ]
     },
     {
+            "slug": "canton-ga",
+            "city": "Canton",
+            "state": "GA",
+            "title": "Home Health Care in Canton, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Canton, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Canton, GA",
+            "heroLead": "Canton has a historic downtown along the Etowah River and has grown into a major north metro community. It serves as a center for Cherokee County and surrounding communities.",
+            "communityLead": "Canton has a historic downtown along the Etowah River and has grown into a major north metro community. It serves as a center for Cherokee County and surrounding communities.",
+            "communityBody": "Canton is part of North Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Canton",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Etowah River Park",
+                    "Historic Downtown Canton",
+                    "Cherokee County History Center"
+            ],
+            "resourceUrl": "https://www.cantonga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Canton, GA?",
+                            "a": "AmeriCare lists Canton among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Canton",
+            "calloutP": "If you're exploring home healthcare in Canton, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "kennesaw-ga",
+                    "woodstock-ga",
+                    "acworth-ga"
+            ]
+    },
+    {
+            "slug": "columbus-ga",
+            "city": "Columbus",
+            "state": "GA",
+            "title": "Home Health Care in Columbus, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Columbus, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Columbus, GA",
+            "heroLead": "Columbus sits along the Chattahoochee River and is known for its riverfront, military history and cultural institutions. As a major west Georgia center, it serves families from a broad surrounding area.",
+            "communityLead": "Columbus sits along the Chattahoochee River and is known for its riverfront, military history and cultural institutions. As a major west Georgia center, it serves families from a broad surrounding area.",
+            "communityBody": "Columbus is a major community in West Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Columbus",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Chattahoochee RiverWalk",
+                    "National Infantry Museum",
+                    "Columbus Museum"
+            ],
+            "resourceUrl": "https://www.columbusga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Columbus, GA?",
+                            "a": "AmeriCare lists Columbus among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Columbus",
+            "calloutP": "If you're exploring home healthcare in Columbus, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "douglasville-ga",
+                    "warner-robins-ga",
+                    "atlanta-ga"
+            ]
+    },
+    {
+            "slug": "covington-ga",
+            "city": "Covington",
+            "state": "GA",
+            "title": "Home Health Care in Covington, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Covington, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Covington, GA",
+            "heroLead": "Covington is known for its historic town square, courthouse and recognizable residential streets. The city is a regional center for Newton County and surrounding east metro communities.",
+            "communityLead": "Covington is known for its historic town square, courthouse and recognizable residential streets. The city is a regional center for Newton County and surrounding east metro communities.",
+            "communityBody": "Covington is part of East Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Covington",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Covington Historic Square",
+                    "Newton County Courthouse",
+                    "Historic downtown film locations"
+            ],
+            "resourceUrl": "https://www.cityofcovington.org/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Covington, GA?",
+                            "a": "AmeriCare lists Covington among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Covington",
+            "calloutP": "If you're exploring home healthcare in Covington, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "mcdonough-ga",
+                    "stockbridge-ga",
+                    "atlanta-ga"
+            ]
+    },
+    {
+            "slug": "cumming-ga",
+            "city": "Cumming",
+            "state": "GA",
+            "title": "Home Health Care in Cumming, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Cumming, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Cumming, GA",
+            "heroLead": "Cumming is the county seat of Forsyth County and a growing north metro community. Its downtown, parks and proximity to Lake Lanier contribute to its local character.",
+            "communityLead": "Cumming is the county seat of Forsyth County and a growing north metro community. Its downtown, parks and proximity to Lake Lanier contribute to its local character.",
+            "communityBody": "Cumming is part of North Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Cumming",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Cumming City Center",
+                    "The Collection at Forsyth",
+                    "Sawnee Mountain Preserve"
+            ],
+            "resourceUrl": "https://www.cityofcumming.net/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Cumming, GA?",
+                            "a": "AmeriCare lists Cumming among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Cumming",
+            "calloutP": "If you're exploring home healthcare in Cumming, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "alpharetta-ga",
+                    "gainesville-ga",
+                    "lawrenceville-ga"
+            ]
+    },
+    {
             "slug": "douglasville-ga",
             "city": "Douglasville",
             "state": "GA",
@@ -240,6 +460,50 @@ export const areasWeServe: AreaCity[] = [
                     "mableton-ga",
                     "fairburn-ga",
                     "atlanta-ga"
+            ]
+    },
+    {
+            "slug": "dublin-ga",
+            "city": "Dublin",
+            "state": "GA",
+            "title": "Home Health Care in Dublin, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Dublin, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Dublin, GA",
+            "heroLead": "Dublin is a central Georgia community with a historic downtown and a regional role serving Laurens County and nearby rural areas. Local festivals and civic institutions contribute to its community identity.",
+            "communityLead": "Dublin is a central Georgia community with a historic downtown and a regional role serving Laurens County and nearby rural areas. Local festivals and civic institutions contribute to its community identity.",
+            "communityBody": "Dublin is part of Central Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Dublin",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Downtown Dublin",
+                    "First African Baptist Church",
+                    "Market on Madison"
+            ],
+            "resourceUrl": "https://www.cityofdublin.org/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Dublin, GA?",
+                            "a": "AmeriCare lists Dublin among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Dublin",
+            "calloutP": "If you're exploring home healthcare in Dublin, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "milledgeville-ga",
+                    "warner-robins-ga",
+                    "statesboro-ga"
             ]
     },
     {
@@ -366,9 +630,53 @@ export const areasWeServe: AreaCity[] = [
             "calloutH2": "Talk with AmeriCare about care in Fairburn",
             "calloutP": "If you're exploring home healthcare in Fairburn, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
             "nearby": [
+                    "newnan-ga",
                     "palmetto-ga",
-                    "union-city-ga",
-                    "atlanta-ga"
+                    "union-city-ga"
+            ]
+    },
+    {
+            "slug": "fayetteville-ga",
+            "city": "Fayetteville",
+            "state": "GA",
+            "title": "Home Health Care in Fayetteville, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Fayetteville, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Fayetteville, GA",
+            "heroLead": "Fayetteville is known for its historic downtown square and its role as the seat of Fayette County. The community combines a long-established town center with growing residential neighborhoods across the south metro area.",
+            "communityLead": "Fayetteville is known for its historic downtown square and its role as the seat of Fayette County. The community combines a long-established town center with growing residential neighborhoods across the south metro area.",
+            "communityBody": "Fayetteville is part of South Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Fayetteville",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Fayette County Courthouse",
+                    "Holliday-Dorsey-Fife House",
+                    "The Legacy Theatre"
+            ],
+            "resourceUrl": "https://www.fayetteville-ga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Fayetteville, GA?",
+                            "a": "AmeriCare lists Fayetteville among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Fayetteville",
+            "calloutP": "If you're exploring home healthcare in Fayetteville, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "peachtree-city-ga",
+                    "newnan-ga",
+                    "griffin-ga"
             ]
     },
     {
@@ -409,8 +717,97 @@ export const areasWeServe: AreaCity[] = [
             "calloutH2": "Talk with AmeriCare about care in Gainesville",
             "calloutP": "If you're exploring home healthcare in Gainesville, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
             "nearby": [
-                    "atlanta-ga",
-                    "alpharetta-ga"
+                    "cumming-ga",
+                    "alpharetta-ga",
+                    "atlanta-ga"
+            ]
+    },
+    {
+            "slug": "griffin-ga",
+            "city": "Griffin",
+            "state": "GA",
+            "title": "Home Health Care in Griffin, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Griffin, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Griffin, GA",
+            "heroLead": "Griffin is a historic Middle Georgia community with a traditional downtown, local arts and civic landmarks. Its location south of Atlanta connects it with smaller communities throughout the region.",
+            "communityLead": "Griffin is a historic Middle Georgia community with a traditional downtown, local arts and civic landmarks. Its location south of Atlanta connects it with smaller communities throughout the region.",
+            "communityBody": "Griffin is part of South Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Griffin",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Griffin Commercial Historic District",
+                    "Griffin-Spalding County Library",
+                    "Bailey-Tebault House"
+            ],
+            "resourceUrl": "https://www.cityofgriffin.com/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Griffin, GA?",
+                            "a": "AmeriCare lists Griffin among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Griffin",
+            "calloutP": "If you're exploring home healthcare in Griffin, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "peachtree-city-ga",
+                    "fayetteville-ga",
+                    "mcdonough-ga"
+            ]
+    },
+    {
+            "slug": "hinesville-ga",
+            "city": "Hinesville",
+            "state": "GA",
+            "title": "Home Health Care in Hinesville, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Hinesville, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Hinesville, GA",
+            "heroLead": "Hinesville is closely connected to Fort Stewart and the military families and communities of coastal Georgia. Its local identity includes a mix of long-established neighborhoods and growing residential areas.",
+            "communityLead": "Hinesville is closely connected to Fort Stewart and the military families and communities of coastal Georgia. Its local identity includes a mix of long-established neighborhoods and growing residential areas.",
+            "communityBody": "Hinesville is part of Coastal Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Hinesville",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Fort Stewart",
+                    "Bryant Commons",
+                    "Historic downtown Hinesville"
+            ],
+            "resourceUrl": "https://www.cityofhinesville.org/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Hinesville, GA?",
+                            "a": "AmeriCare lists Hinesville among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Hinesville",
+            "calloutP": "If you're exploring home healthcare in Hinesville, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "savannah-ga",
+                    "pooler-ga",
+                    "statesboro-ga"
             ]
     },
     {
@@ -543,6 +940,50 @@ export const areasWeServe: AreaCity[] = [
             ]
     },
     {
+            "slug": "locust-grove-ga",
+            "city": "Locust Grove",
+            "state": "GA",
+            "title": "Home Health Care in Locust Grove, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Locust Grove, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Locust Grove, GA",
+            "heroLead": "Locust Grove has grown from a small railroad-era community into a residential center in southern Henry County. Its location along the I-75 corridor connects it with McDonough, Jackson and other nearby communities.",
+            "communityLead": "Locust Grove has grown from a small railroad-era community into a residential center in southern Henry County. Its location along the I-75 corridor connects it with McDonough, Jackson and other nearby communities.",
+            "communityBody": "Locust Grove is part of South Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Locust Grove",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Locust Grove Train Viewing Platform",
+                    "Noah's Ark Animal Sanctuary",
+                    "Tanger Outlets Locust Grove"
+            ],
+            "resourceUrl": "https://locustgrove-ga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Locust Grove, GA?",
+                            "a": "AmeriCare lists Locust Grove among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Locust Grove",
+            "calloutP": "If you're exploring home healthcare in Locust Grove, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "mcdonough-ga",
+                    "griffin-ga",
+                    "stockbridge-ga"
+            ]
+    },
+    {
             "slug": "mableton-ga",
             "city": "Mableton",
             "state": "GA",
@@ -624,6 +1065,8 @@ export const areasWeServe: AreaCity[] = [
             "calloutH2": "Talk with AmeriCare about care in Macon",
             "calloutP": "If you're exploring home healthcare in Macon, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
             "nearby": [
+                    "warner-robins-ga",
+                    "milledgeville-ga",
                     "atlanta-ga"
             ]
     },
@@ -710,7 +1153,95 @@ export const areasWeServe: AreaCity[] = [
             "nearby": [
                     "stockbridge-ga",
                     "jonesboro-ga",
-                    "atlanta-ga"
+                    "locust-grove-ga"
+            ]
+    },
+    {
+            "slug": "milledgeville-ga",
+            "city": "Milledgeville",
+            "state": "GA",
+            "title": "Home Health Care in Milledgeville, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Milledgeville, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Milledgeville, GA",
+            "heroLead": "Milledgeville has a deep connection to Georgia history, having served as the state's capital in the nineteenth century. Its historic district and university community remain central to its identity.",
+            "communityLead": "Milledgeville has a deep connection to Georgia history, having served as the state's capital in the nineteenth century. Its historic district and university community remain central to its identity.",
+            "communityBody": "Milledgeville is part of Central Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Milledgeville",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Georgia's Old Governor's Mansion",
+                    "Georgia College & State University",
+                    "Historic State Capitol building"
+            ],
+            "resourceUrl": "https://www.milledgeville.com/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Milledgeville, GA?",
+                            "a": "AmeriCare lists Milledgeville among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Milledgeville",
+            "calloutP": "If you're exploring home healthcare in Milledgeville, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "macon-ga",
+                    "warner-robins-ga",
+                    "dublin-ga"
+            ]
+    },
+    {
+            "slug": "newnan-ga",
+            "city": "Newnan",
+            "state": "GA",
+            "title": "Home Health Care in Newnan, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Newnan, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Newnan, GA",
+            "heroLead": "Newnan's historic downtown and preserved architecture reflect its long history as the Coweta County seat. The city serves families across a growing part of west-central Georgia.",
+            "communityLead": "Newnan's historic downtown and preserved architecture reflect its long history as the Coweta County seat. The city serves families across a growing part of west-central Georgia.",
+            "communityBody": "Newnan is part of West Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Newnan",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Historic Downtown Newnan",
+                    "Coweta County Courthouse",
+                    "Oak Hill Cemetery"
+            ],
+            "resourceUrl": "https://www.cityofnewnan.org/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Newnan, GA?",
+                            "a": "AmeriCare lists Newnan among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Newnan",
+            "calloutP": "If you're exploring home healthcare in Newnan, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "fairburn-ga",
+                    "peachtree-city-ga",
+                    "fayetteville-ga"
             ]
     },
     {
@@ -797,6 +1328,94 @@ export const areasWeServe: AreaCity[] = [
                     "fairburn-ga",
                     "union-city-ga",
                     "atlanta-ga"
+            ]
+    },
+    {
+            "slug": "peachtree-city-ga",
+            "city": "Peachtree City",
+            "state": "GA",
+            "title": "Home Health Care in Peachtree City, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Peachtree City, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Peachtree City, GA",
+            "heroLead": "Peachtree City is widely recognized for its planned neighborhoods, greenways and extensive golf-cart path network. Its connected community design gives the city a distinctive identity in the south metro region.",
+            "communityLead": "Peachtree City is widely recognized for its planned neighborhoods, greenways and extensive golf-cart path network. Its connected community design gives the city a distinctive identity in the south metro region.",
+            "communityBody": "Peachtree City is part of South Metro Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Peachtree City",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Peachtree City path network",
+                    "Lake Peachtree",
+                    "The Fred Amphitheater"
+            ],
+            "resourceUrl": "https://peachtree-city.org/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Peachtree City, GA?",
+                            "a": "AmeriCare lists Peachtree City among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Peachtree City",
+            "calloutP": "If you're exploring home healthcare in Peachtree City, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "fayetteville-ga",
+                    "newnan-ga",
+                    "griffin-ga"
+            ]
+    },
+    {
+            "slug": "pooler-ga",
+            "city": "Pooler",
+            "state": "GA",
+            "title": "Home Health Care in Pooler, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Pooler, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Pooler, GA",
+            "heroLead": "Pooler has grown as a residential and commercial community west of Savannah, with convenient connections to the Savannah metropolitan area and regional transportation corridors.",
+            "communityLead": "Pooler has grown as a residential and commercial community west of Savannah, with convenient connections to the Savannah metropolitan area and regional transportation corridors.",
+            "communityBody": "Pooler is part of Coastal Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Pooler",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Tom Triplett Community Park",
+                    "Pooler Old Town area",
+                    "National Museum of the Mighty Eighth Air Force"
+            ],
+            "resourceUrl": "https://www.pooler-ga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Pooler, GA?",
+                            "a": "AmeriCare lists Pooler among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Pooler",
+            "calloutP": "If you're exploring home healthcare in Pooler, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "savannah-ga",
+                    "hinesville-ga",
+                    "statesboro-ga"
             ]
     },
     {
@@ -887,6 +1506,50 @@ export const areasWeServe: AreaCity[] = [
             ]
     },
     {
+            "slug": "savannah-ga",
+            "city": "Savannah",
+            "state": "GA",
+            "title": "Home Health Care in Savannah, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Savannah, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Savannah, GA",
+            "heroLead": "Savannah is known for its historic squares, coastal setting and distinctive architecture. The city is a major coastal Georgia center with neighborhoods and communities extending throughout the region.",
+            "communityLead": "Savannah is known for its historic squares, coastal setting and distinctive architecture. The city is a major coastal Georgia center with neighborhoods and communities extending throughout the region.",
+            "communityBody": "Savannah is part of Coastal Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Savannah",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Forsyth Park",
+                    "Savannah Historic District",
+                    "River Street"
+            ],
+            "resourceUrl": "https://www.savannahga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Savannah, GA?",
+                            "a": "AmeriCare lists Savannah among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Savannah",
+            "calloutP": "If you're exploring home healthcare in Savannah, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "pooler-ga",
+                    "hinesville-ga",
+                    "statesboro-ga"
+            ]
+    },
+    {
             "slug": "smyrna-ga",
             "city": "Smyrna",
             "state": "GA",
@@ -930,6 +1593,50 @@ export const areasWeServe: AreaCity[] = [
             ]
     },
     {
+            "slug": "statesboro-ga",
+            "city": "Statesboro",
+            "state": "GA",
+            "title": "Home Health Care in Statesboro, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Statesboro, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Statesboro, GA",
+            "heroLead": "Statesboro is a regional center in southeast Georgia, shaped by its university community, downtown district and agricultural surroundings. It serves families from Bulloch County and neighboring communities.",
+            "communityLead": "Statesboro is a regional center in southeast Georgia, shaped by its university community, downtown district and agricultural surroundings. It serves families from Bulloch County and neighboring communities.",
+            "communityBody": "Statesboro is part of East Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Statesboro",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Georgia Southern University",
+                    "Downtown Statesboro",
+                    "Averitt Center for the Arts"
+            ],
+            "resourceUrl": "https://www.statesboroga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Statesboro, GA?",
+                            "a": "AmeriCare lists Statesboro among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Statesboro",
+            "calloutP": "If you're exploring home healthcare in Statesboro, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "savannah-ga",
+                    "hinesville-ga",
+                    "pooler-ga"
+            ]
+    },
+    {
             "slug": "stockbridge-ga",
             "city": "Stockbridge",
             "state": "GA",
@@ -967,9 +1674,97 @@ export const areasWeServe: AreaCity[] = [
             "calloutH2": "Talk with AmeriCare about care in Stockbridge",
             "calloutP": "If you're exploring home healthcare in Stockbridge, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
             "nearby": [
+                    "locust-grove-ga",
                     "mcdonough-ga",
-                    "jonesboro-ga",
-                    "atlanta-ga"
+                    "jonesboro-ga"
+            ]
+    },
+    {
+            "slug": "thomasville-ga",
+            "city": "Thomasville",
+            "state": "GA",
+            "title": "Home Health Care in Thomasville, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Thomasville, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Thomasville, GA",
+            "heroLead": "Thomasville is known for its historic downtown, oak-lined streets and regional heritage. It serves as a center for south Georgia communities near the Florida line.",
+            "communityLead": "Thomasville is known for its historic downtown, oak-lined streets and regional heritage. It serves as a center for south Georgia communities near the Florida line.",
+            "communityBody": "Thomasville is part of South Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Thomasville",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Big Oak",
+                    "Thomasville History Center",
+                    "Pebble Hill Plantation"
+            ],
+            "resourceUrl": "https://www.thomasville.org/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Thomasville, GA?",
+                            "a": "AmeriCare lists Thomasville among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Thomasville",
+            "calloutP": "If you're exploring home healthcare in Thomasville, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "valdosta-ga",
+                    "tifton-ga",
+                    "albany-ga"
+            ]
+    },
+    {
+            "slug": "tifton-ga",
+            "city": "Tifton",
+            "state": "GA",
+            "title": "Home Health Care in Tifton, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Tifton, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Tifton, GA",
+            "heroLead": "Tifton is a south Georgia community with a strong agricultural and educational identity. Its location along major transportation routes makes it a service center for surrounding rural communities.",
+            "communityLead": "Tifton is a south Georgia community with a strong agricultural and educational identity. Its location along major transportation routes makes it a service center for surrounding rural communities.",
+            "communityBody": "Tifton is part of South Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Tifton",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Georgia Museum of Agriculture",
+                    "Fulwood Park",
+                    "Downtown Tifton"
+            ],
+            "resourceUrl": "https://www.tifton.net/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Tifton, GA?",
+                            "a": "AmeriCare lists Tifton among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Tifton",
+            "calloutP": "If you're exploring home healthcare in Tifton, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "valdosta-ga",
+                    "thomasville-ga",
+                    "albany-ga"
             ]
     },
     {
@@ -1055,6 +1850,94 @@ export const areasWeServe: AreaCity[] = [
                     "east-point-ga",
                     "fairburn-ga",
                     "palmetto-ga"
+            ]
+    },
+    {
+            "slug": "valdosta-ga",
+            "city": "Valdosta",
+            "state": "GA",
+            "title": "Home Health Care in Valdosta, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Valdosta, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Valdosta, GA",
+            "heroLead": "Valdosta is a regional hub in south Georgia, with a historic downtown, university community and connections to surrounding rural counties. Families in the area may look for care resources close to home.",
+            "communityLead": "Valdosta is a regional hub in south Georgia, with a historic downtown, university community and connections to surrounding rural counties. Families in the area may look for care resources close to home.",
+            "communityBody": "Valdosta is part of South Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Valdosta",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Historic Downtown Valdosta",
+                    "Valdosta State University",
+                    "Grand Bay Wildlife Management Area"
+            ],
+            "resourceUrl": "https://www.valdostacity.com/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Valdosta, GA?",
+                            "a": "AmeriCare lists Valdosta among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Valdosta",
+            "calloutP": "If you're exploring home healthcare in Valdosta, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "tifton-ga",
+                    "thomasville-ga",
+                    "albany-ga"
+            ]
+    },
+    {
+            "slug": "warner-robins-ga",
+            "city": "Warner Robins",
+            "state": "GA",
+            "title": "Home Health Care in Warner Robins, GA | AmeriCare Home Health",
+            "description": "Explore home healthcare options in Warner Robins, GA with AmeriCare. Learn about pediatric and adult care, skilled nursing and support for families.",
+            "heroH1": "Compassionate Home Healthcare in Warner Robins, GA",
+            "heroLead": "Warner Robins developed alongside Robins Air Force Base and has a strong connection to aviation, military families and the broader Middle Georgia region. It is an important community south of Macon.",
+            "communityLead": "Warner Robins developed alongside Robins Air Force Base and has a strong connection to aviation, military families and the broader Middle Georgia region. It is an important community south of Macon.",
+            "communityBody": "Warner Robins is part of Central Georgia. Families in the area may have different needs as they explore support at home for a child, adult or older family member.",
+            "panelLabel": "Getting to know Warner Robins",
+            "panelTitle": "Local places and community identity",
+            "landmarks": [
+                    "Museum of Aviation",
+                    "Robins Air Force Base area",
+                    "Warner Robins civic center"
+            ],
+            "resourceUrl": "https://www.wrga.gov/",
+            "faqs": [
+                    {
+                            "q": "Does AmeriCare provide home healthcare in Warner Robins, GA?",
+                            "a": "AmeriCare lists Warner Robins among the communities it aims to serve. Contact the team to confirm current coverage, staffing availability and whether the services needed can be provided at the requested address."
+                    },
+                    {
+                            "q": "Can my child receive in-home nursing through GAPP?",
+                            "a": "GAPP may provide in-home nursing for eligible medically fragile children under 21. Eligibility, medical necessity, provider participation and authorized hours are determined through Georgia's program requirements. Contact AmeriCare to discuss the process; approval is not guaranteed."
+                    },
+                    {
+                            "q": "Does AmeriCare help adults and seniors?",
+                            "a": "AmeriCare offers information about adult care options, including personal care, companionship and applicable Medicaid program pathways. The right option depends on the individual's needs and program requirements."
+                    },
+                    {
+                            "q": "How do I get started?",
+                            "a": "Call AmeriCare at (404) 494-2187 or use the contact options on its website. A coordinator can discuss the general situation, explain possible next steps and identify what information may be needed."
+                    }
+            ],
+            "calloutH2": "Talk with AmeriCare about care in Warner Robins",
+            "calloutP": "If you're exploring home healthcare in Warner Robins, Georgia, contact AmeriCare to discuss your family's situation and learn what options may be appropriate.",
+            "nearby": [
+                    "macon-ga",
+                    "milledgeville-ga",
+                    "dublin-ga"
             ]
     },
     {
