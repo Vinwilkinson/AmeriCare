@@ -8,7 +8,7 @@ import { areasWeServe, TRUST_ITEMS } from "./cities";
 export const metadata: Metadata = pageMetadata({
     title: "Georgia Areas We Serve",
     description:
-        "Explore AmeriCare Home Health's Georgia service-area pages. Find home healthcare information for children and adults in 24 communities across Georgia.",
+        "Explore AmeriCare Home Health's Georgia service-area pages. Find home healthcare information for children and adults in 44 communities across Georgia.",
     path: "/areas-we-serve",
 });
 
