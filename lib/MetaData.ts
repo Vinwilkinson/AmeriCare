@@ -1,7 +1,9 @@
 import { Metadata } from "next";
 
 // ─── Site constants ─────────────────────────────────────────────────────────
-export const SITE_URL = "https://americareinhome.com";
+// Production serves www and 308-redirects the apex host to www, so every
+// canonical, sitemap and structured-data URL must use the www host.
+export const SITE_URL = "https://www.americareinhome.com";
 export const SITE_NAME = "AmeriCare";
 export const SITE_TAGLINE = "AmeriCare Home Health | Atlanta's Award-Winning Home Health Provider";
 export const SITE_DESCRIPTION =

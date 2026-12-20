@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 import { areasWeServe } from "@/app/(pages)/areas-we-serve/cities";
 
-const BASE = "https://americareinhome.com";
+const BASE = "https://www.americareinhome.com";
 
 // Use a fixed date per page so the sitemap is stable between builds.
 // Update a page's date string whenever its content significantly changes.

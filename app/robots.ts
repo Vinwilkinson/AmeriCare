@@ -15,7 +15,7 @@ export default function robots(): MetadataRoute.Robots {
                 ],
             },
         ],
-        sitemap: "https://americareinhome.com/sitemap.xml",
-        host: "https://americareinhome.com",
+        sitemap: "https://www.americareinhome.com/sitemap.xml",
+        host: "https://www.americareinhome.com",
     };
 }
